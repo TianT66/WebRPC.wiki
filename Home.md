@@ -1,5 +1,5 @@
 1. Build a stand-alone server: 
-> You can build a stand-alone server by extracting the contents of the "WebServer.zip" file. 
+/n You can build a stand-alone server by extracting the contents of the "WebServer.zip" file. 
 > Run the "WebServer" project.
 
 2. Run the client program 1)
